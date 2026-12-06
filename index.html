@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PixelPro Studio helpt bedrijven, verenigingen en particulieren met websites, logo's, flyers en presentaties.">
+  <title>PixelPro Studio | Van idee naar online werkelijkheid</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d1930'/%3E%3Cpath d='M8 22 L16 8 L24 22' fill='none' stroke='%2370c5ff' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='20' r='2' fill='%2334d399'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <a class="brand-link" href="#home" aria-label="PixelPro Studio, naar home"><span class="brand-pixel">PixelPro</span><span class="brand-studio">Studio</span></a>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      type="button"
+      aria-label="Menu openen"
+      aria-expanded="false"
+      aria-controls="navigation"
+    >
+      ☰
+    </button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home">Home</a>
+      <a href="#diensten">Diensten</a>
+      <a href="#prijzen">Prijzen</a>
+      <a href="#pixelproChatToggle" data-open-pixel-chat>PixelPilot AI</a>
+      <a href="#werk">Ons werk</a>
+      <a href="#over">Over ons</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <div class="hero-brand-lockup">
+          <img class="hero-brand-logo" src="pixelpro-logo.png" alt="PixelPro Studio logo">
+        </div>
+        <span class="eyebrow">Welkom bij PixelPro Studio</span>
+        <h1>Jouw idee.<br><span>Onze creativiteit.</span></h1>
+        <p class="hero-subtitle">Van idee naar online werkelijkheid.</p>
+        <p>
+          Wij helpen bedrijven, verenigingen, clubs en particulieren
+          met websites, ontwerpen en digitale ideeën. Eerlijk, betaalbaar
+          en met persoonlijk overleg.
+        </p>
+        <div class="button-row">
+          <a class="button primary" href="#diensten">Bekijk onze diensten</a>
+          <a class="button secondary" href="#werk">Bekijk ons werk</a>
+          <a class="button secondary" href="#contact">Neem contact op</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <span class="doodle-wifi hero-wifi" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 26C23 15 41 15 52 26" stroke="#70c5ff" stroke-width="5" stroke-linecap="round"/>
+            <path d="M20 35C27 28 37 28 44 35" stroke="#5eead4" stroke-width="5" stroke-linecap="round"/>
+            <path d="M27.5 43.5C30 41 34 41 36.5 43.5" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="32" cy="51" r="4" fill="#70c5ff"/>
+          </svg>
+        </span>
+        <div class="hero-card-icon">✦</div>
+        <h2>Creatief. Betaalbaar. Persoonlijk.</h2>
+        <p>
+          Een jong team dat ervaring opdeed met onze eigen webshop Printify 3D
+          en nu ook anderen helpt met websites en ontwerpen.
+        </p>
+        <div class="hero-tags">
+          <a href="#diensten">Websites</a>
+          <a href="#diensten">Design</a>
+        </div>
+        <div class="hero-card-actions">
+          <a class="button primary full-width" href="#prijzen">Bekijk startprijzen →</a>
+        </div>
+      </div>
+
+      <button class="doodle-dino hero-dino" type="button" aria-label="Vrolijke dino" data-dino-msg="Rawr! Zullen we iets moois bouwen?">
+        <span class="dino-bubble" aria-hidden="true">Rawr!</span>
+        <svg viewBox="0 0 110 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Staart & lijf -->
+          <path d="M20 76C12 72 8 64 11 55C14 63 22 65 29 63L36 45C39 36 47 30 58 30H72C82 30 89 37 89 47C89 54 84 60 76 61H66V83C66 87 63 90 59 90H54V76H43V90H38C34 90 31 87 31 83V74C26 76 23 77 20 76Z" fill="#34d399"/>
+          <!-- Buikvlek -->
+          <path d="M51 54C56 54 60 58 60 65V73H45V62C45 57 47 54 51 54Z" fill="#a7f3d0"/>
+          <!-- Stekels -->
+          <path d="M40 33L34 26L45 27Z" fill="#fbbf24"/>
+          <path d="M35 44L27 40L36 37Z" fill="#fbbf24"/>
+          <path d="M32 55L24 53L32 49Z" fill="#fbbf24"/>
+          <!-- Zonnebril -->
+          <rect x="61" y="37" width="13" height="8" rx="2" fill="#0d1930"/>
+          <rect x="76" y="37" width="12" height="8" rx="2" fill="#0d1930"/>
+          <path d="M55 40H61M74 40H76" stroke="#0d1930" stroke-width="2.5" stroke-linecap="round"/>
+          <rect x="64" y="39" width="4" height="2" rx="1" fill="#70c5ff"/>
+          <rect x="79" y="39" width="4" height="2" rx="1" fill="#70c5ff"/>
+          <!-- Glimlach & armpje -->
+          <path d="M71 51C74 53 79 53 82 50" stroke="#065f46" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M62 63H71" stroke="#065f46" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </section>
+
+    <!-- DIENSTEN -->
+    <section class="section" id="diensten">
+      <div class="section-heading">
+        <span class="eyebrow">Wat we doen</span>
+        <h2>Onze diensten</h2>
+        <p>Van een nieuwe website tot een herkenbaar logo of een overzichtelijke flyer.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <h3>Websites bouwen</h3>
+          <p>Een moderne, overzichtelijke website voor jouw bedrijf, vereniging, club of eigen idee.</p>
+          <strong>Vanaf €49</strong>
+          <a href="#contact" class="button secondary card-button" data-service="Website laten maken">Aanvragen →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h8M18 7h2M4 12h2M10 12h10M4 17h9M17 17h3"/><circle cx="15" cy="7" r="2.2"/><circle cx="7" cy="12" r="2.2"/><circle cx="15" cy="17" r="2.2"/></svg></div>
+          <h3>Website aanpassen</h3>
+          <p>Teksten bijwerken, kleuren veranderen, nieuwe onderdelen toevoegen en kleine verbeteringen.</p>
+          <strong>Vanaf €10</strong>
+          <a href="#contact" class="button secondary card-button" data-service="Website aanpassen">Aanvragen →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 2 2-7 7H12v-2Z"/><path d="M16 6l2 2M4 20l1.5-5.5L15 5a2.1 2.1 0 0 1 3 3L8.5 17.5 4 20Z"/></svg></div>
+          <h3>Logo ontwerpen</h3>
+          <p>Een eenvoudig, duidelijk en herkenbaar logo dat past bij jouw merk, club of project.</p>
+          <strong>Vanaf €10</strong>
+          <a href="#contact" class="button secondary card-button" data-service="Logo ontwerpen">Aanvragen →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></div>
+          <h3>Socialmediaposts</h3>
+          <p>Strakke ontwerpen voor Instagram, Facebook of andere kanalen die je zelf kunt plaatsen.</p>
+          <strong>3 voor €10</strong>
+          <a href="#contact" class="button secondary card-button" data-service="Socialmediaposts">Aanvragen →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M15 3v5h5M9 13h6M9 17h4"/></svg></div>
+          <h3>Flyers ontwerpen</h3>
+          <p>Een opvallende flyer voor een actie, open dag, evenement, vereniging of bedrijf.</p>
+          <strong>Vanaf €5</strong>
+          <a href="#contact" class="button secondary card-button" data-service="Flyer ontwerpen">Aanvragen →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9h6M7 12h4"/></svg></div>
+          <h3>Presentaties</h3>
+          <p>Een overzichtelijke presentatie met een rustige, duidelijke stijl voor school of werk.</p>
+          <strong>Vanaf €10</strong>
+          <a href="#contact" class="button secondary card-button" data-service="Presentatie maken">Aanvragen →</a>
+        </article>
+      </div>
+
+      <p class="small-note centered-note">
+        We ontwerpen socialmediaposts als afbeeldingen/bestanden, maar plaatsen of beheren geen accounts.
+      </p>
+    </section>
+
+    <!-- PRIJZEN -->
+    <section class="section section-muted" id="prijzen">
+      <div class="section-heading">
+        <span class="eyebrow">Duidelijke prijzen</span>
+        <h2>Onze prijzen</h2>
+        <p>Dit zijn voorgestelde startprijzen. De uiteindelijke prijs spreken we altijd vooraf samen af.</p>
+      </div>
+
+      <div class="price-layout">
+        <article class="price-card">
+          <h3>Websites</h3>
+          <div class="price-list">
+            <div class="price-line"><span>Basiswebsite (1 pagina)</span><strong>€49</strong></div>
+            <div class="price-line"><span>Uitgebreide website (meerdere secties/pagina's)</span><strong>€99</strong></div>
+            <div class="price-line"><span>Kleine aanpassing</span><strong>Vanaf €10</strong></div>
+          </div>
+          <div class="price-actions">
+            <a
+              href="#contact"
+              class="button primary full-width"
+              data-service="Website laten maken"
+              data-package="Ik wil graag een website laten maken (Basiswebsite €49 of Uitgebreide website €99)."
+            >
+              Website aanvragen →
+            </a>
+          </div>
+        </article>
+
+        <article class="price-card">
+          <h3>Ontwerpen</h3>
+          <div class="price-list">
+            <div class="price-line"><span>Eenvoudig logo</span><strong>€10</strong></div>
+            <div class="price-line"><span>3 socialmediaposts</span><strong>€10</strong></div>
+            <div class="price-line"><span>6 socialmediaposts</span><strong>€18</strong></div>
+            <div class="price-line"><span>Basisflyer</span><strong>€5</strong></div>
+            <div class="price-line"><span>Uitgebreide flyer</span><strong>€15</strong></div>
+            <div class="price-line"><span>Presentatie</span><strong>Vanaf €10</strong></div>
+          </div>
+          <div class="price-actions">
+            <a
+              href="#contact"
+              class="button primary full-width"
+              data-service="Logo ontwerpen"
+              data-package="Ik wil graag een ontwerp aanvragen (bijv. logo, flyer, socialmediaposts of presentatie)."
+            >
+              Ontwerp aanvragen →
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <p class="small-note centered-note">
+        Domeinnaam, hosting, drukwerk en andere externe kosten zijn niet standaard inbegrepen.
+        Twijfel je wat bij jouw idee past? <a href="#contact" class="inline-link" data-service="Andere vraag">Stuur ons gerust een bericht.</a>
+      </p>
+    </section>
+
+    <!-- ONS WERK -->
+    <section class="section section-muted" id="werk">
+      <div class="section-heading">
+        <span class="eyebrow">Onze projecten</span>
+        <h2>Ons werk</h2>
+        <p>We laten graag zien wat we zelf maken en geven een beeld van de stijl en soorten ontwerpen die we bouwen.</p>
+      </div>
+
+      <article class="project-card printify-card">
+        <div class="doodle-printer" aria-hidden="true" title="3D-printer">
+          <svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Printer frame -->
+            <rect x="14" y="14" width="68" height="62" rx="10" stroke="#0d1930" stroke-width="4" fill="#f0f9ff"/>
+            <rect x="18" y="68" width="60" height="10" rx="4" fill="#0d1930"/>
+            <!-- Gantry balk -->
+            <rect x="16" y="30" width="64" height="5" rx="2.5" fill="#2996d3"/>
+            <!-- Printkop -->
+            <rect x="40" y="25" width="16" height="14" rx="3" fill="#0d1930"/>
+            <path d="M45 39H51L48 45Z" fill="#f59e0b"/>
+            <!-- Printbed & 3D kubus -->
+            <rect x="28" y="61" width="40" height="5" rx="2" fill="#94a3b8"/>
+            <rect x="40" y="48" width="16" height="13" rx="2" fill="#34d399"/>
+            <path d="M40 53H56" stroke="#065f46" stroke-width="1.5" stroke-dasharray="2 2"/>
+            <!-- Filament spoel bovenop -->
+            <circle cx="72" cy="14" r="8" fill="#fb7185" stroke="#0d1930" stroke-width="3"/>
+            <circle cx="72" cy="14" r="2.5" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="project-label">Eigen project · Actief</div>
+        <h3>Printify 3D</h3>
+        <p class="project-slogan">Van idee naar 3D.</p>
+
+        <p>
+          Printify 3D is onze eigen webshop met 3D-geprinte producten.
+          We bedenken en zoeken producten uit, printen ze met onze eigen
+          3D-printer en verkopen ze via onze webshop.
+        </p>
+
+        <p>
+          In onze webshop vind je onder andere handige accessoires,
+          sleutelhangers, fidgetproducten en andere creatieve 3D-prints.
+        </p>
+
+        <p>
+          We houden ons bezig met productideeën, het printproces,
+          productpresentatie en online verkoop. Zo hebben we zelf praktijkervaring
+          opgedaan met het opzetten en presenteren van een online project.
+        </p>
+
+        <div class="button-row">
+          <a
+            class="button primary"
+            href="https://bit.ly/printify3dshop"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Bekijk Printify 3D →
+          </a>
+          <a class="button secondary" href="#over">Lees ons verhaal</a>
+        </div>
+      </article>
+
+      <div class="showcase-block">
+        <div class="showcase-header">
+          <div class="project-label">PixelPro Studio · Voorbeelden</div>
+          <h3>Voorbeeldontwerpen &amp; demo's</h3>
+          <p>
+            Hieronder zie je voorbeelden van wat wij kunnen maken. We maken altijd eerlijk
+            onderscheid tussen demo's / conceptvoorbeelden en echte opdrachten.
+          </p>
+        </div>
+
+        <div class="showcase-grid" id="showcaseGrid"></div>
+      </div>
+    </section>
+
+    <!-- PREVIEW MODAL VOOR VOORBEELDEN -->
+    <div class="modal-backdrop" id="previewModal" hidden aria-hidden="true">
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="close-button" id="closeModal" type="button" aria-label="Voorbeeld sluiten">×</button>
+        <span class="project-label" id="modalTag"></span>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-summary" id="modalDescription"></p>
+
+        <div class="modal-preview-box" id="modalPreviewBox"></div>
+
+        <div class="modal-meta">
+          <div>
+            <strong>Wat zit erin?</strong>
+            <p id="modalDeliverables"></p>
+          </div>
+          <div>
+            <strong>Richtprijs</strong>
+            <p id="modalPrice"></p>
+          </div>
+        </div>
+
+        <div class="button-row">
+          <a href="#contact" class="button primary" id="modalRequestBtn">Zoiets aanvragen →</a>
+          <button type="button" class="button secondary" id="closeModalBtn">Sluiten</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- OVER ONS -->
+    <section class="section" id="over">
+      <div class="section-heading">
+        <span class="eyebrow">Wie zijn wij?</span>
+        <h2>Over PixelPro Studio</h2>
+        <p>Een jong, leergierig team dat graag meedenkt en duidelijke digitale oplossingen maakt.</p>
+      </div>
+
+      <div class="about-box">
+        <h3>Wij zijn de makers van Printify 3D.</h3>
+        <p>
+          Wij zijn een jong team met veel interesse in technologie, vormgeving,
+          websites en ondernemen.
+        </p>
+        <p>
+          Ons eerste project is <strong>Printify 3D</strong>: een eigen webshop met
+          3D-geprinte producten. Daarbij doen we alles zelf — van het bedenken
+          en printen van producten tot het maken van de website en de presentatie.
+        </p>
+        <p>
+          Omdat we onze mogelijkheden wilden uitbreiden en anderen wilden helpen,
+          zijn we <strong>PixelPro Studio</strong> gestart. Met wat we hebben geleerd,
+          helpen we nu ook bedrijven, verenigingen, sportclubs en particulieren aan een
+          sterke website of een mooi ontwerp.
+        </p>
+        <p>
+          We zijn een beginnend team en blijven onze vaardigheden elke dag uitbreiden.
+          Daarom zijn we altijd eerlijk over wat wel en niet lukt, luisteren we goed
+          naar jouw idee en maken we vooraf duidelijke afspraken over prijs en planning.
+        </p>
+
+        <div class="button-row">
+          <a class="button primary" href="#werkwijze">Bekijk onze werkwijze</a>
+          <a class="button secondary" href="#contact">Kom in contact</a>
+        </div>
+      </div>
+
+      <div class="values-grid">
+        <div><strong>Creativiteit</strong><span>Frisse ideeën uitwerken tot iets moois.</span></div>
+        <div><strong>Betaalbaarheid</strong><span>Eerlijke en duidelijke startprijzen.</span></div>
+        <div><strong>Eerlijkheid</strong><span>Open over onze ervaring en wat haalbaar is.</span></div>
+        <div><strong>Samenwerking</strong><span>Persoonlijk overleg en ruimte voor feedback.</span></div>
+      </div>
+    </section>
+
+    <!-- WERKWIJZE -->
+    <section class="section section-muted" id="werkwijze">
+      <div class="section-heading">
+        <span class="eyebrow">Van idee tot resultaat</span>
+        <h2>Zo werken we</h2>
+        <p>We houden het proces simpel, overzichtelijk en bespreken alles netjes vooraf.</p>
+      </div>
+
+      <div class="steps">
+        <article><span>01</span><h3>Jij vertelt je idee</h3><p>Je stuurt een bericht en legt uit wat je nodig hebt, voor wie het is en wat je wilt bereiken.</p></article>
+        <article><span>02</span><h3>We bespreken de mogelijkheden</h3><p>We kijken samen wat haalbaar is, bespreken de stijl en spreken vooraf de prijs af.</p></article>
+        <article><span>03</span><h3>We maken een eerste ontwerp</h3><p>We gaan aan de slag met jouw website, logo, flyer of presentatie.</p></article>
+        <article><span>04</span><h3>Jij geeft feedback</h3><p>Je bekijkt het resultaat en vertelt rustig wat er goed is en wat nog aangepast mag worden.</p></article>
+        <article><span>05</span><h3>We leveren het op</h3><p>Als je tevreden bent, leveren we de afgesproken bestanden of website netjes op.</p></article>
+      </div>
+
+      <div class="section-cta">
+        <a class="button primary" href="#contact" data-service="Website laten maken">Start jouw aanvraag →</a>
+        <a class="button secondary" href="#faq">Bekijk veelgestelde vragen</a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="section-heading">
+        <span class="eyebrow">Veelgestelde vragen</span>
+        <h2>Heb je een vraag?</h2>
+        <p>Hier vind je antwoorden op vragen die we vaak krijgen.</p>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Voor wie werken jullie?</summary>
+          <p>We werken graag voor kleine bedrijven, verenigingen, sportclubs, schoolprojecten en particulieren die op zoek zijn naar een betaalbare website of een duidelijk ontwerp.</p>
+        </details>
+        <details>
+          <summary>Zijn jullie een groot professioneel bureau?</summary>
+          <p>Nee, we zijn een jong en beginnend team dat ervaring opbouwt. Juist daarom houden we onze prijzen toegankelijk en zijn we altijd eerlijk over wat we wel en niet kunnen maken.</p>
+        </details>
+        <details>
+          <summary>Wat is de link tussen PixelPro Studio en Printify 3D?</summary>
+          <p>Printify 3D is ons eigen project: een webshop met 3D-geprinte producten. Daar hebben we veel geleerd over websites bouwen, ontwerpen en presenteren. Vanuit dat enthousiasme zijn we PixelPro Studio begonnen om ook anderen te helpen.</p>
+        </details>
+        <details>
+          <summary>Kan ik eerst een voorbeeld zien?</summary>
+          <p>Ja! In de sectie <a href="#werk" class="inline-link">Ons werk</a> staan alvast conceptvoorbeelden. Bij een opdracht laten we waar mogelijk ook eerst een opzet of schets zien voordat we het afronden.</p>
+        </details>
+        <details>
+          <summary>Hoe snel is een ontwerp of website klaar?</summary>
+          <p>Dat hangt af van de opdracht. Een eenvoudige flyer, socialmediapost of logo is vaak binnen enkele dagen klaar. Voor een website spreken we vooraf samen een realistische planning af.</p>
+        </details>
+        <details>
+          <summary>Zijn domeinnaam, hosting en drukwerk inbegrepen?</summary>
+          <p>Niet standaard. De prijzen op deze pagina gelden voor het ontwerp en het bouwen. Eventuele externe kosten (zoals een eigen domeinnaam of drukwerk) bespreken we altijd vooraf.</p>
+        </details>
+        <details>
+          <summary>Beheren jullie ook mijn socialmedia-account?</summary>
+          <p>Nee. Wij ontwerpen de afbeeldingen en posts zodat ze er netjes uitzien, maar je plaatst ze zelf op je eigen kanalen.</p>
+        </details>
+        <details>
+          <summary>Hoe vraag ik een opdracht aan?</summary>
+          <p>Vul het <a href="#contact" class="inline-link">contactformulier</a> in of stuur direct een e-mail naar <a href="mailto:pixelprodiensten@gmail.com" class="inline-link">pixelprodiensten@gmail.com</a> met je idee en je wensen.</p>
+        </details>
+      </div>
+
+      <div class="section-cta">
+        <a class="button primary" href="#contact" data-service="Andere vraag">Stel een andere vraag →</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-muted" id="contact">
+      <div class="section-heading">
+        <span class="eyebrow">Neem contact op</span>
+        <h2>Heb je iets nodig?</h2>
+        <p>
+          Wil je een website laten maken, een ontwerp aanvragen,
+          of gewoon een idee voorleggen?
+          Stuur ons gerust een bericht.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <form id="contactForm" class="contact-form" novalidate>
+          <label for="contactName">Je naam *</label>
+          <input id="contactName" name="name" type="text" placeholder="Vul je naam in" required>
+
+          <label for="contactEmail">Je e-mailadres *</label>
+          <input id="contactEmail" name="email" type="email" placeholder="jouw@email.nl" required>
+
+          <label for="contactSubject">Waar gaat je bericht over?</label>
+          <select id="contactSubject" name="subject">
+            <option value="Website laten maken">Website laten maken</option>
+            <option value="Website aanpassen">Website aanpassen</option>
+            <option value="Logo ontwerpen">Logo ontwerpen</option>
+            <option value="Flyer ontwerpen">Flyer ontwerpen</option>
+            <option value="Socialmediaposts">Socialmediaposts</option>
+            <option value="Presentatie maken">Presentatie maken</option>
+            <option value="Samenwerken">Samenwerken</option>
+            <option value="Andere vraag">Andere vraag</option>
+          </select>
+
+          <label for="websiteUrl">Website of project waarover je contact opneemt (optioneel)</label>
+          <input id="websiteUrl" name="website" type="url" placeholder="https://voorbeeld.nl">
+
+          <label for="contactMessage">Je bericht *</label>
+          <textarea
+            id="contactMessage"
+            name="message"
+            rows="6"
+            placeholder="Vertel ons kort wat je nodig hebt, voor wie het is en eventuele wensen..."
+            required
+          ></textarea>
+
+          <button class="button primary full-width" type="submit">Verstuur je bericht</button>
+
+          <p class="form-note" id="formMessage" aria-live="polite">
+            Je e-mailprogramma wordt geopend met je bericht alvast ingevuld.
+          </p>
+
+          <div class="form-fallback" id="formFallback" hidden>
+            <p>Opent je e-mailprogramma niet automatisch? Kopieer dan je volledige bericht en mail het naar <strong>pixelprodiensten@gmail.com</strong>.</p>
+            <button type="button" class="button secondary full-width" id="copyFormMessage">Kopieer volledig bericht</button>
+          </div>
+        </form>
+
+        <aside class="contact-info">
+          <span class="doodle-wifi contact-wifi" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 26C23 15 41 15 52 26" stroke="#70c5ff" stroke-width="5" stroke-linecap="round"/>
+              <path d="M20 35C27 28 37 28 44 35" stroke="#34d399" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="32" cy="48" r="4" fill="#70c5ff"/>
+            </svg>
+          </span>
+          <h3>Mail ons gerust!</h3>
+          <p>
+            Heb je iets nodig of wil je iets vragen? Stuur ons een e-mail.
+            Ook als je nog niet precies weet wat je wilt, denken we graag met je mee.
+          </p>
+
+          <ul class="contact-checklist">
+            <li>Vertel kort wat je wilt laten maken</li>
+            <li>Noem voor welk bedrijf, club of doel het is</li>
+            <li>Geef eventueel voorbeelden of kleuren door</li>
+          </ul>
+
+          <a href="mailto:pixelprodiensten@gmail.com" class="email-link">
+            pixelprodiensten@gmail.com
+          </a>
+
+          <div class="contact-info-buttons">
+            <a href="mailto:pixelprodiensten@gmail.com?subject=Vraag%20voor%20PixelPro%20Studio" class="button primary full-width">
+              Open e-mailapp
+            </a>
+            <button class="button secondary full-width" id="copyEmail" type="button">
+              Kopieer e-mailadres
+            </button>
+          </div>
+
+          <p class="small-note">
+            We reageren zo snel mogelijk per e-mail.
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <button class="doodle-dino footer-dino" type="button" aria-label="Footer dino" data-dino-msg="Tot snel! ✦">
+      <span class="dino-bubble" aria-hidden="true">Tot snel!</span>
+      <svg viewBox="0 0 90 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M18 64C12 61 9 54 11 47C14 53 20 55 25 53L31 39C34 31 41 26 50 26H62C70 26 76 32 76 40C76 46 71 51 64 52H56V71C56 74 53 77 50 77H46V64H37V77H33C30 77 27 74 27 71V63C23 64 20 65 18 64Z" fill="#70c5ff"/>
+        <path d="M44 46C48 46 51 49 51 55V62H39V53C39 48 41 46 44 46Z" fill="#bae6fd"/>
+        <path d="M35 28L30 22L39 23Z" fill="#fbbf24"/>
+        <path d="M30 38L23 35L31 32Z" fill="#fbbf24"/>
+        <circle cx="62" cy="36" r="3" fill="#0d1930"/>
+        <circle cx="63" cy="35" r="1" fill="#fff"/>
+        <path d="M60 44C63 46 67 46 69 43" stroke="#0d1930" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <a class="logo footer-logo" href="#home" aria-label="PixelPro Studio, terug naar home"><img src="pixelpro-logo.png" alt="PixelPro Studio"></a>
+    <p>Van idee naar online werkelijkheid.</p>
+    <p>Websites · Ontwerpen</p>
+    <a href="mailto:pixelprodiensten@gmail.com">pixelprodiensten@gmail.com</a>
+
+    <div class="footer-links">
+      <a href="#diensten">Diensten</a>
+      <a href="#prijzen">Prijzen</a>
+      <a href="#werk">Ons werk</a>
+      <a href="#over">Over ons</a>
+      <a href="#werkwijze">Werkwijze</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="https://bit.ly/printify3dshop" target="_blank" rel="noopener noreferrer">Printify 3D ↗</a>
+    </div>
+
+    <div class="footer-bottom">
+      <small>© <span id="year"></span> PixelPro Studio</small>
+      <a href="#home" class="back-to-top">Terug naar boven ↑</a>
+    </div>
+  </footer>
+
+
+  <aside class="pixel-chat" id="pixelChat" aria-label="PixelPilot AI chat">
+    <section class="pixel-chat-panel" id="pixelChatPanel" aria-label="Chatvenster" hidden>
+      <header><div><strong>PixelPilot AI</strong><small>Ideeën voor websites en design</small></div><button id="pixelChatClose" type="button" aria-label="Chat sluiten">×</button></header>
+      <div class="pixel-chat-messages" id="pixelChatMessages" aria-live="polite"><p class="pixel-message pixel-bot">Hoi! Ik denk mee over websites, logo’s en ontwerpen. Wat wil je maken?</p></div>
+      <form id="pixelChatForm"><input id="pixelChatInput" autocomplete="off" placeholder="Typ je vraag…" aria-label="Je bericht"><button type="submit" aria-label="Bericht versturen">➤</button></form>
+    </section>
+    <button id="pixelChatToggle" class="pixel-chat-toggle" type="button" aria-expanded="false" aria-controls="pixelChatPanel"><span aria-hidden="true">✦</span><span>PixelPilot AI</span></button>
+  </aside>
+
+</body>
+</html>
