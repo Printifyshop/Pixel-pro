@@ -1587,3 +1587,34 @@ summary:focus-visible {
 #pixelChatForm button { width:42px; border:0; border-radius:50%; color:#fff; background:#155e9b; font-size:1.15rem; cursor:pointer; }
 @media(max-width:560px) { .pixel-chat { left:12px; bottom:12px; } .pixel-chat-panel { width:calc(100vw - 24px); height:min(72vh,540px); } }
 
+
+
+/* Compacte navigatie en inhoud op kleine schermen */
+[hidden]{display:none!important}
+img,svg,video{max-width:100%}html{-webkit-text-size-adjust:100%;scroll-padding-top:70px}
+.hero-content,.hero-card,.section,.card-grid>*,.showcase-grid>*,.contact-layout>*{min-width:0}
+@media(max-width:900px),(max-height:520px) and (orientation:landscape){
+ .header{padding:5px max(10px,env(safe-area-inset-left));min-height:54px;gap:6px;flex-wrap:wrap}
+ .brand-link{font-size:clamp(17px,4.5vw,23px)}
+ .menu-toggle{display:block;min-width:40px;min-height:38px}
+ .navigation{display:none;width:100%;max-height:55dvh;overflow:auto;align-items:stretch;gap:2px;padding:4px 0}
+ .navigation.open{display:flex;flex-direction:column}.navigation a{padding:6px 9px;font-size:14px}
+ .hero{min-height:0;padding:22px 12px 30px;grid-template-columns:1fr;gap:12px}
+ .hero h1{font-size:clamp(27px,6vw,43px);margin-bottom:8px}
+ .hero-subtitle{font-size:17px;margin-bottom:5px}.hero-content>p:not(.hero-subtitle){font-size:15px;line-height:1.45}
+ .hero-brand-lockup{margin-bottom:8px;padding:5px}
+ .hero-brand-logo{width:45px;height:45px;object-fit:contain}
+ .hero-card{padding:12px;max-width:none}.hero-card-icon,.hero-dino,.footer-dino,.doodle-printer,.hero-wifi{display:none!important}
+ .section{padding:25px 12px}.section-heading{margin-bottom:12px}
+ .card-grid,.showcase-grid,.price-layout,.contact-layout{grid-template-columns:1fr!important;gap:10px}
+ .button-row,.hero .button-row{display:flex;flex-wrap:wrap;gap:6px;max-width:none}
+ .button-row .button{width:auto;font-size:14px;padding:8px 12px}
+ .modal-backdrop{padding:8px}.modal-dialog{max-height:calc(100dvh - 16px);overflow:auto;padding:14px}
+ .pixel-chat{left:8px;bottom:max(8px,env(safe-area-inset-bottom))}
+ .pixel-chat-toggle{padding:8px 12px;font-size:13px}
+ .pixel-chat-panel{width:calc(100vw - 16px);height:min(62dvh,490px)}
+}
+@media(max-height:520px) and (orientation:landscape){
+ .hero{grid-template-columns:1.3fr .7fr;align-items:start;padding:12px;gap:10px}
+ .hero-card{padding:8px}.hero h1{font-size:27px}
+}
